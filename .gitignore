@@ -1,0 +1,10 @@
+# Ignore guide files (as requested)
+docs/1_data_setup_guide.md
+docs/4_power_bi_guide.md
+
+# Ignore generated and processed data files
+data/
+*.csv
+
+# Power BI temp files
+*.pbix.temp
